@@ -67,7 +67,7 @@ Insurance-Risk-Analysis/
 Insurance risk analysis plays an important role in maintaining financial stability and improving decision-making.
 
 This project demonstrates how data analysis can transform insurance data into meaningful insights, helping businesses better understand risk and manage financial uncertainty.
-
+<img src="" alt="Image Description" width="600">
 ---
 
 <div align="center">

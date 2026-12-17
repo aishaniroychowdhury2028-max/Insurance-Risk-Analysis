@@ -12,7 +12,8 @@ An analytical project focused on understanding and evaluating insurance risks th
 ![Status](https://img.shields.io/badge/STATUS-Completed-E8A0BF?style=for-the-badge)
 
 </div>
-
+"https://github.com/aishaniroychowdhury2028-max/Insurance-Risk-Analysis/blob/55d222eeffa97b22b105cd9b144960890a24607d/DashBoard%20SS.png"
+<img src="" alt="Image Description" width="600">
 ---
 
 ## 🌸 About the Project
@@ -71,7 +72,6 @@ This project demonstrates how data analysis can transform insurance data into me
 ---
 
 <div align="center">
-"https://github.com/aishaniroychowdhury2028-max/Insurance-Risk-Analysis/blob/bafcee20b616445b20524d79f79395806c98b14f/DashBoard%20SS.png"
 ### ✨ Thank You for Visiting! ✨
 
 *Turning Data into Decisions, One Insight at a Time.* 💗

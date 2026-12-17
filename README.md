@@ -71,7 +71,7 @@ This project demonstrates how data analysis can transform insurance data into me
 ---
 
 <div align="center">
-
+"https://github.com/aishaniroychowdhury2028-max/Insurance-Risk-Analysis/blob/bafcee20b616445b20524d79f79395806c98b14f/DashBoard%20SS.png"
 ### ✨ Thank You for Visiting! ✨
 
 *Turning Data into Decisions, One Insight at a Time.* 💗
